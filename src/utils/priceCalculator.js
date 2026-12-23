@@ -1,6 +1,6 @@
 /**
- * Centralized Price & Tax Calculator for SavoryOps UserWebsite
- * (Exact parity with SavoryOps UserApp priceCalculator.js)
+ * Centralized Price & Tax Calculator for ArboDine UserWebsite
+ * (Exact parity with ArboDine UserApp priceCalculator.js)
  * Handles item price calculation considering:
  * - Base price (branch-level price override or item price)
  * - Tax Application Mode (apply_all, branch_level, ordertype_level, item_level)

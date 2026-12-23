@@ -1,5 +1,5 @@
 /**
- * Shared Cart Billing & Tax Breakdown Core Engine for SavoryOps
+ * Shared Cart Billing & Tax Breakdown Core Engine for ArboDine
  * Single canonical source of truth across:
  *   - SavoryOps_UserWebsite
  *   - SavoryOps_UserApp
