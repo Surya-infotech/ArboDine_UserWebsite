@@ -22,7 +22,7 @@
   &:hover {
     transform: translateY(-6px);
     box-shadow: 0 16px 30px rgba(0, 0, 0, 0.08);
-    border-color: rgba(2, 136, 2, 0.3);
+    border-color: rgba(16, 42, 67, 0.3);
 
     .dish-img {
       transform: scale(1.08);
@@ -30,8 +30,8 @@
   }
 
   &:focus-visible {
-    border-color: #028802;
-    box-shadow: 0 0 0 3px rgba(2, 136, 2, 0.2);
+    border-color: #102A43;
+    box-shadow: 0 0 0 3px rgba(16, 42, 67, 0.2);
   }
 
   &.deal-card {
@@ -47,8 +47,8 @@
 
   &.unlimited-card {
     &:hover {
-      border-color: rgba(16, 185, 129, 0.45);
-      box-shadow: 0 16px 30px rgba(16, 185, 129, 0.12);
+      border-color: rgba(16, 42, 67, 0.45);
+      box-shadow: 0 16px 30px rgba(16, 42, 67, 0.12);
     }
   }
 
@@ -125,7 +125,7 @@
   left: 12px;
   background: rgba(15, 23, 42, 0.8);
   backdrop-filter: blur(8px);
-  color: #69e869;
+  color: #C6A15B;
   font-size: 0.725rem;
   font-weight: 700;
   padding: 3px 10px;
@@ -142,7 +142,7 @@
   position: absolute;
   top: 12px;
   left: 12px;
-  background: linear-gradient(135deg, #028802 0%, #00b000 100%);
+  background: linear-gradient(135deg, #102A43 0%, #00b000 100%);
   color: #ffffff;
   font-size: 0.725rem;
   font-weight: 800;
@@ -158,7 +158,7 @@
   }
 
   &.unlimited {
-    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    background: linear-gradient(135deg, #102A43 0%, #1D4268 100%);
   }
 }
 
@@ -201,7 +201,7 @@
   white-space: nowrap;
 
   &--success {
-    background: #16a34a;
+    background: #102A43;
     color: #ffffff;
   }
 
@@ -257,13 +257,13 @@
     align-items: center;
     justify-content: center;
     box-sizing: border-box;
-    border: 1.8px solid #2e7d32;
+    border: 1.8px solid #102A43;
 
     .diet-dot {
       width: 7.5px;
       height: 7.5px;
       border-radius: 50%;
-      background: #2e7d32;
+      background: #102A43;
       display: block;
     }
   }
@@ -353,7 +353,7 @@
 .dish-price {
   font-size: 1.25rem;
   font-weight: 800;
-  color: #028802;
+  color: #102A43;
   display: inline-flex;
   align-items: baseline;
 
@@ -370,9 +370,9 @@
   align-self: flex-start;
   font-size: 0.68rem;
   font-weight: 700;
-  color: #028802;
+  color: #102A43;
   background: #f0fdf4;
-  border: 1px solid #bbf7d0;
+  border: 1px solid #D8E2EC;
   padding: 1px 7px;
   border-radius: 9999px;
 }
@@ -391,26 +391,26 @@
   width: 38px;
   height: 38px;
   padding: 0;
-  border: 1.5px solid #028802;
+  border: 1.5px solid #102A43;
   background: #f0fdf4;
-  color: #028802;
+  color: #102A43;
   border-radius: 50%;
   cursor: pointer;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-  box-shadow: 0 2px 8px rgba(2, 136, 2, 0.12);
+  box-shadow: 0 2px 8px rgba(16, 42, 67, 0.12);
   flex-shrink: 0;
 
   .addon-btn-icon {
     font-size: 1.25rem;
-    color: #028802;
+    color: #102A43;
     transition: transform 0.2s ease, color 0.2s ease;
   }
 
   &:hover {
-    background: #028802;
+    background: #102A43;
     color: #ffffff;
     transform: scale(1.08);
-    box-shadow: 0 6px 16px rgba(2, 136, 2, 0.3);
+    box-shadow: 0 6px 16px rgba(16, 42, 67, 0.3);
 
     .addon-btn-icon {
       color: #ffffff;
@@ -423,7 +423,7 @@
 }
 
 .dish-add-btn {
-  background: #028802;
+  background: #102A43;
   color: #ffffff;
   border: none;
   width: 38px;
@@ -434,18 +434,18 @@
   align-items: center;
   justify-content: center;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-  box-shadow: 0 4px 12px rgba(2, 136, 2, 0.25);
+  box-shadow: 0 4px 12px rgba(16, 42, 67, 0.25);
   flex-shrink: 0;
   position: relative;
 
   &:hover {
-    background: #026b02;
+    background: #0B1E30;
     transform: scale(1.08);
-    box-shadow: 0 6px 16px rgba(2, 136, 2, 0.35);
+    box-shadow: 0 6px 16px rgba(16, 42, 67, 0.35);
   }
 
   &.added {
-    background: #026b02;
+    background: #0B1E30;
   }
 
   .dish-btn-count-badge {
@@ -511,8 +511,8 @@
 
     &.is-selected {
       background: #f0fdf4;
-      border-color: #028802;
-      box-shadow: 0 2px 6px rgba(2, 136, 2, 0.1);
+      border-color: #102A43;
+      box-shadow: 0 2px 6px rgba(16, 42, 67, 0.1);
     }
 
     &.not-selectable {
@@ -539,7 +539,7 @@
     }
 
     .addon-checkbox-input {
-      accent-color: #028802;
+      accent-color: #102A43;
       width: 16px;
       height: 16px;
       cursor: pointer;
@@ -547,7 +547,7 @@
 
     .addon-price {
       font-weight: 700;
-      color: #028802;
+      color: #102A43;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -556,12 +556,12 @@
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        color: #028802;
+        color: #102A43;
         line-height: 1;
 
         svg {
           font-size: 1.25rem;
-          color: #028802;
+          color: #102A43;
         }
       }
     }

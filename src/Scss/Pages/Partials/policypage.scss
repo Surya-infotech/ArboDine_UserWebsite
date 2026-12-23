@@ -45,8 +45,8 @@
       width: 54px;
       height: 54px;
       border-radius: 16px;
-      background: linear-gradient(135deg, rgba(2, 136, 2, 0.12) 0%, rgba(105, 232, 105, 0.25) 100%);
-      color: #028802;
+      background: linear-gradient(135deg, rgba(16, 42, 67, 0.12) 0%, rgba(198, 161, 91, 0.25) 100%);
+      color: #102A43;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -73,8 +73,8 @@
         display: inline-flex;
         align-items: center;
         background: #f0fdf4;
-        color: #15803d;
-        border: 1px solid #bbf7d0;
+        color: #0B1E30;
+        border: 1px solid #D8E2EC;
         font-size: 0.76rem;
         font-weight: 700;
         text-transform: uppercase;
@@ -123,7 +123,7 @@
       overflow-x: auto;
       padding: 4px 0;
       scrollbar-width: thin;
-      scrollbar-color: var(--secondary-color, #69e869) transparent;
+      scrollbar-color: var(--secondary-color, #C6A15B) transparent;
 
       &::-webkit-scrollbar {
         height: 6px !important;
@@ -141,11 +141,11 @@
       }
 
       &::-webkit-scrollbar-thumb {
-        background-color: var(--secondary-color, #69e869) !important;
+        background-color: var(--secondary-color, #C6A15B) !important;
         border-radius: 10px !important;
 
         &:hover {
-          background-color: var(--secondary-color, #69e869) !important;
+          background-color: var(--secondary-color, #C6A15B) !important;
         }
       }
     }
@@ -171,9 +171,9 @@
       }
 
       &.active {
-        background: #028802;
+        background: #102A43;
         color: #ffffff;
-        box-shadow: 0 4px 10px rgba(2, 136, 2, 0.2);
+        box-shadow: 0 4px 10px rgba(16, 42, 67, 0.2);
       }
     }
   }
@@ -263,7 +263,7 @@
       }
 
       a {
-        color: #028802;
+        color: #102A43;
         text-decoration: underline;
         font-weight: 500;
         &:hover {
@@ -274,10 +274,10 @@
       blockquote {
         margin: 1.5rem 0;
         padding: 12px 20px;
-        border-left: 4px solid #028802;
+        border-left: 4px solid #102A43;
         background: #f0fdf4;
         border-radius: 0 12px 12px 0;
-        color: #166534;
+        color: #0B1E30;
         font-style: italic;
       }
 
@@ -361,7 +361,7 @@
       .policy-footer-contact {
         .contact-link {
           font-size: 0.86rem;
-          color: #028802;
+          color: #102A43;
           font-weight: 600;
           text-decoration: none;
 
@@ -399,7 +399,7 @@
       display: inline-flex;
       padding: 10px 24px;
       border-radius: 12px;
-      background: #028802;
+      background: #102A43;
       color: #ffffff;
       font-weight: 600;
       text-decoration: none;
@@ -407,7 +407,7 @@
 
       &:hover {
         background: #016601;
-        box-shadow: 0 4px 12px rgba(2, 136, 2, 0.25);
+        box-shadow: 0 4px 12px rgba(16, 42, 67, 0.25);
       }
     }
   }

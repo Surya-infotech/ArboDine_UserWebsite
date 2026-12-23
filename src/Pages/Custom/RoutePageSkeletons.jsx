@@ -54,7 +54,7 @@ const SurfaceCard = ({ radius = "20px", accent = false, sx = {}, children }) => 
           height: 4,
           width: "100%",
           background:
-            "linear-gradient(90deg, rgba(2, 136, 2, 0.35) 0%, rgba(34, 197, 94, 0.35) 100%)",
+            "linear-gradient(90deg, rgba(16, 42, 67, 0.35) 0%, rgba(16, 42, 67, 0.35) 100%)",
         }}
       />
     )}
@@ -130,7 +130,7 @@ const SummarySideCard = ({ rows = 5, hasButton = true, buttonHeight = 46 }) => (
             height={buttonHeight}
             sx={{
               borderRadius: "14px",
-              bgcolor: "rgba(2, 136, 2, 0.14)",
+              bgcolor: "rgba(16, 42, 67, 0.14)",
               mt: 1,
             }}
           />
@@ -215,7 +215,7 @@ export const HomeSkeleton = () => (
               variant="rounded"
               width={170}
               height={48}
-              sx={{ borderRadius: "9999px", bgcolor: "rgba(34, 197, 94, 0.35)" }}
+              sx={{ borderRadius: "9999px", bgcolor: "rgba(16, 42, 67, 0.35)" }}
             />
             <Skeleton
               animation="wave"
@@ -327,7 +327,7 @@ export const ReservationListSkeleton = ({ showBreadcrumb = true }) => (
           width: { xs: "100%", sm: 190 },
           height: 44,
           borderRadius: "12px",
-          bgcolor: "rgba(2, 136, 2, 0.14)",
+          bgcolor: "rgba(16, 42, 67, 0.14)",
         }}
       />
     </Box>
@@ -934,7 +934,7 @@ export const AddressListSkeleton = () => (
           width: { xs: "100%", sm: 175 },
           height: 44,
           borderRadius: "12px",
-          bgcolor: "rgba(2, 136, 2, 0.14)",
+          bgcolor: "rgba(16, 42, 67, 0.14)",
         }}
       />
     </Box>
@@ -1081,7 +1081,7 @@ export const ProfileSkeleton = ({ showBreadcrumb = true }) => (
             variant="rounded"
             width={165}
             height={44}
-            sx={{ borderRadius: "12px", bgcolor: "rgba(2, 136, 2, 0.14)" }}
+            sx={{ borderRadius: "12px", bgcolor: "rgba(16, 42, 67, 0.14)" }}
           />
         </Box>
       </Box>
@@ -1134,7 +1134,7 @@ export const SettingsSkeleton = () => (
             variant="rounded"
             width={165}
             height={44}
-            sx={{ borderRadius: "12px", bgcolor: "rgba(2, 136, 2, 0.14)" }}
+            sx={{ borderRadius: "12px", bgcolor: "rgba(16, 42, 67, 0.14)" }}
           />
         </Box>
       </SurfaceCard>
@@ -1305,7 +1305,7 @@ export const SigninSkeleton = () => (
         animation="wave"
         variant="rounded"
         height={48}
-        sx={{ borderRadius: "14px", bgcolor: "rgba(2, 136, 2, 0.14)" }}
+        sx={{ borderRadius: "14px", bgcolor: "rgba(16, 42, 67, 0.14)" }}
       />
     </SurfaceCard>
   </Box>
@@ -1470,7 +1470,7 @@ export const RewardsSkeleton = ({ showBreadcrumb = true }) => (
         animation="wave"
         variant="rounded"
         height={164}
-        sx={{ borderRadius: "20px", bgcolor: "rgba(2, 136, 2, 0.14)" }}
+        sx={{ borderRadius: "20px", bgcolor: "rgba(16, 42, 67, 0.14)" }}
       />
 
       <Box

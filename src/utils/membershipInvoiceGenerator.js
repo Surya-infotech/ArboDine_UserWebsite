@@ -111,7 +111,7 @@ const buildInvoiceStyles = () => `
     padding: 16px 18px;
     border-radius: 10px;
     border: 1px solid #e2e8f0;
-    border-top: 4px solid #028802;
+    border-top: 4px solid #102A43;
     background: #ffffff;
     margin-bottom: 14px;
   }
@@ -134,7 +134,7 @@ const buildInvoiceStyles = () => `
     margin: 0 0 3px 0;
     font-size: 18px;
     font-weight: 800;
-    color: #028802;
+    color: #102A43;
     letter-spacing: 0.4px;
     text-transform: uppercase;
   }
@@ -172,9 +172,9 @@ const buildInvoiceStyles = () => `
     font-weight: 800;
     letter-spacing: 0.4px;
     text-transform: uppercase;
-    background: #dcfce7;
-    color: #15803d;
-    border: 1px solid #bbf7d0;
+    background: #EEF3F8;
+    color: #0B1E30;
+    border: 1px solid #D8E2EC;
   }
   .mem-status-pill.is-refunded {
     background: #fee2e2;
@@ -205,7 +205,7 @@ const buildInvoiceStyles = () => `
     border-bottom: 1px solid #f1f5f9;
     font-size: 12px;
     font-weight: 800;
-    color: #028802;
+    color: #102A43;
     text-transform: uppercase;
     letter-spacing: 0.4px;
   }
@@ -294,14 +294,14 @@ const buildInvoiceStyles = () => `
   }
   .mem-table th {
     background: #f0fdf4;
-    color: #166534;
+    color: #0B1E30;
     font-size: 11px;
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 0.3px;
     padding: 9px 12px;
     text-align: left;
-    border-bottom: 1px solid #bbf7d0;
+    border-bottom: 1px solid #D8E2EC;
   }
   .mem-table td {
     padding: 10px 12px;
@@ -367,10 +367,10 @@ const buildInvoiceStyles = () => `
   .mem-sum-total {
     margin-top: 6px;
     padding-top: 8px;
-    border-top: 2px solid #028802;
+    border-top: 2px solid #102A43;
     font-size: 14px;
     font-weight: 800;
-    color: #028802;
+    color: #102A43;
   }
   .mem-footer {
     text-align: center;

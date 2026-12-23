@@ -50,7 +50,7 @@ export const getItemStatusColor = (status) => {
   const norm = String(status || "").trim().toLowerCase();
   switch (norm) {
     case "completed":
-      return "#16a34a";
+      return "#102A43";
     case "pending":
       return "#f44336";
     case "cancelled":
@@ -80,7 +80,7 @@ export const getOrderTypeBackgroundColor = (orderType) => {
       return "#9c27b0";
     case "quickorder":
     case "quick":
-      return "#8ab17d";
+      return "#102A43";
     default:
       return "#4a90e2";
   }

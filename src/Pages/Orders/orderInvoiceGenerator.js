@@ -747,9 +747,9 @@ const generateInvoiceBodyHTML = (
       if (bundleItems.length > 0) {
         const includedItemsLabel = getTranslation("includeditems");
         bundleItemsHtml = `
-          <div style="margin-top: 6px; padding: 6px 8px; background-color: #F0FDF4; border: 1px solid #DCFCE7; border-radius: 6px;">
-            <div style="font-size: 9px; font-weight: bold; color: #166534; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 4px;">
-              <span style="display: inline-block; width: 5px; height: 5px; border-radius: 50%; background-color: #16A34A; margin-right: 4px;"></span>
+          <div style="margin-top: 6px; padding: 6px 8px; background-color: #F0FDF4; border: 1px solid #EEF3F8; border-radius: 6px;">
+            <div style="font-size: 9px; font-weight: bold; color: #0B1E30; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 4px;">
+              <span style="display: inline-block; width: 5px; height: 5px; border-radius: 50%; background-color: #102A43; margin-right: 4px;"></span>
               ${escapeHtml(includedItemsLabel)} (${bundleItems.length})
             </div>
             <div style="display: flex; flex-direction: column; gap: 3px;">
@@ -759,8 +759,8 @@ const generateInvoiceBodyHTML = (
               const biQty = bi?.qty || bi?.quantity || 1;
               const biName = bi?.itemname || bi?.name || bi?.productname || "";
               const qtyBadge = isBiUnlim
-                ? `<span style="background-color: #DCFCE7; color: #16A34A; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 11px; line-height: 1;">&infin;</span>`
-                : `<span style="background-color: #DCFCE7; color: #16A34A; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 9px;">${escapeHtml(String(biQty))}x</span>`;
+                ? `<span style="background-color: #EEF3F8; color: #102A43; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 11px; line-height: 1;">&infin;</span>`
+                : `<span style="background-color: #EEF3F8; color: #102A43; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 9px;">${escapeHtml(String(biQty))}x</span>`;
 
               return `
                     <div style="display: flex; align-items: center; gap: 5px; font-size: 10px; color: #374151; background: #ffffff; border: 1px solid #E5E7EB; border-radius: 4px; padding: 2px 6px;">
@@ -887,9 +887,9 @@ const generateInvoiceBodyHTML = (
       if (bundleItems.length > 0) {
         const includedItemsLabel = getTranslation("includeditems");
         bundleItemsHtml = `
-          <div style="margin-top: 6px; padding: 6px 8px; background-color: #F0FDF4; border: 1px solid #DCFCE7; border-radius: 6px;">
-            <div style="font-size: 9px; font-weight: bold; color: #166534; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 4px;">
-              <span style="display: inline-block; width: 5px; height: 5px; border-radius: 50%; background-color: #16A34A; margin-right: 4px;"></span>
+          <div style="margin-top: 6px; padding: 6px 8px; background-color: #F0FDF4; border: 1px solid #EEF3F8; border-radius: 6px;">
+            <div style="font-size: 9px; font-weight: bold; color: #0B1E30; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 4px;">
+              <span style="display: inline-block; width: 5px; height: 5px; border-radius: 50%; background-color: #102A43; margin-right: 4px;"></span>
               ${escapeHtml(includedItemsLabel)} (${bundleItems.length})
             </div>
             <div style="display: flex; flex-direction: column; gap: 3px;">
@@ -899,8 +899,8 @@ const generateInvoiceBodyHTML = (
               const biQty = bi?.qty || bi?.quantity || 1;
               const biName = bi?.itemname || bi?.name || bi?.productname || "";
               const qtyBadge = isBiUnlim
-                ? `<span style="background-color: #DCFCE7; color: #16A34A; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 11px; line-height: 1;">&infin;</span>`
-                : `<span style="background-color: #DCFCE7; color: #16A34A; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 9px;">${escapeHtml(String(biQty))}x</span>`;
+                ? `<span style="background-color: #EEF3F8; color: #102A43; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 11px; line-height: 1;">&infin;</span>`
+                : `<span style="background-color: #EEF3F8; color: #102A43; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 9px;">${escapeHtml(String(biQty))}x</span>`;
 
               return `
                     <div style="display: flex; align-items: center; gap: 5px; font-size: 10px; color: #374151; background: #ffffff; border: 1px solid #E5E7EB; border-radius: 4px; padding: 2px 6px;">
@@ -1003,7 +1003,7 @@ const generateInvoiceBodyHTML = (
   const showMembershipRow = memberDiscountVal > 0;
   const membershipRow = showMembershipRow
     ? `
-      <div class="summary-row" style="color: #028802; font-weight: 600;">
+      <div class="summary-row" style="color: #102A43; font-weight: 600;">
         <span>${escapeHtml(getTranslation("membership"))}${memberCodeLabel}</span>
         <span>- ${formatPrice(memberDiscountVal)}</span>
       </div>
@@ -1032,7 +1032,7 @@ const generateInvoiceBodyHTML = (
     : "";
   const discountRow = discountAmount > 0
     ? `
-      <div class="summary-row" style="color: #059669; font-weight: 600;">
+      <div class="summary-row" style="color: #1D4268; font-weight: 600;">
         <span>${escapeHtml(getTranslation("discount"))}${discountCodeLabel}</span>
         <span>- ${formatPrice(discountAmount)}</span>
       </div>
@@ -1400,7 +1400,7 @@ const generateInvoiceBodyHTML = (
     }
         ${cashbackEarnedVal > 0
       ? `
-            <div class="summary-row" style="color: #15803d; font-weight: 700;">
+            <div class="summary-row" style="color: #0B1E30; font-weight: 700;">
               <span>${escapeHtml(getTranslation("cashbackearned"))}</span>
               <span>+${formatPrice(cashbackEarnedVal)} (${escapeHtml(getTranslation("addedtowallet"))})</span>
             </div>

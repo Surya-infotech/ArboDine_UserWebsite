@@ -22,7 +22,7 @@
       color: #0f172a;
 
       .gc-head-icon {
-        color: #028802;
+        color: #102A43;
       }
     }
   }
@@ -36,9 +36,9 @@
   .gc-saved-chip {
     padding: 0.34rem 0.72rem;
     border-radius: 9999px;
-    border: 1px solid #028802;
+    border: 1px solid #102A43;
     background: #ffffff;
-    color: #028802;
+    color: #102A43;
     font-size: 0.76rem;
     font-weight: 700;
     cursor: pointer;
@@ -49,7 +49,7 @@
     }
 
     &.is-applied {
-      background: #028802;
+      background: #102A43;
       color: #ffffff;
     }
 
@@ -65,7 +65,7 @@
     justify-content: space-between;
     gap: 0.6rem;
     background: #f0fdf4;
-    border: 1px solid #86efac;
+    border: 1px solid #DFC48C;
     border-radius: 12px;
     padding: 0.5rem 0.65rem;
   }
@@ -78,7 +78,7 @@
     min-width: 0;
     flex: 1;
     font-size: 0.8rem;
-    color: #166534;
+    color: #0B1E30;
 
     .gc-applied-code {
       font-weight: 800;
@@ -86,7 +86,7 @@
     }
 
     .gc-applied-avail {
-      color: #15803d;
+      color: #0B1E30;
       font-weight: 600;
     }
   }
@@ -122,8 +122,8 @@
     }
 
     &:focus {
-      border-color: #028802;
-      box-shadow: 0 0 0 3px rgba(2, 136, 2, 0.15);
+      border-color: #102A43;
+      box-shadow: 0 0 0 3px rgba(16, 42, 67, 0.15);
     }
 
     &:disabled {

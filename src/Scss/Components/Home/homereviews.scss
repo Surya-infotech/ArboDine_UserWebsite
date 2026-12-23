@@ -35,9 +35,9 @@
       gap: 6px;
       padding: 6px 16px;
       border-radius: 9999px;
-      background: rgba(2, 136, 2, 0.08);
-      color: #028802;
-      border: 1px solid rgba(2, 136, 2, 0.2);
+      background: rgba(16, 42, 67, 0.08);
+      color: #102A43;
+      border: 1px solid rgba(16, 42, 67, 0.2);
       font-size: 0.8125rem;
       font-weight: 700;
       letter-spacing: 0.5px;
@@ -47,7 +47,7 @@
 
       svg {
         font-size: 1rem;
-        color: #028802;
+        color: #102A43;
       }
     }
 
@@ -120,11 +120,11 @@
     }
 
     &:hover:not(:disabled) {
-      background: #028802;
-      border-color: #028802;
+      background: #102A43;
+      border-color: #102A43;
       color: #ffffff;
       transform: translateY(-50%) scale(1.12);
-      box-shadow: 0 8px 26px rgba(2, 136, 2, 0.38);
+      box-shadow: 0 8px 26px rgba(16, 42, 67, 0.38);
     }
 
     &:active:not(:disabled) {
@@ -213,8 +213,8 @@
 
   &:hover {
     transform: translateY(-4px);
-    border-color: rgba(2, 136, 2, 0.25);
-    box-shadow: 0 12px 28px -4px rgba(2, 136, 2, 0.08);
+    border-color: rgba(16, 42, 67, 0.25);
+    box-shadow: 0 12px 28px -4px rgba(16, 42, 67, 0.08);
   }
 
   @media (max-width: 1120px) {
@@ -446,8 +446,8 @@
           gap: 4px;
           font-size: 0.725rem;
           font-weight: 700;
-          color: #028802;
-          background: rgba(2, 136, 2, 0.1);
+          color: #102A43;
+          background: rgba(16, 42, 67, 0.1);
           padding: 3px 8px;
           border-radius: 9999px;
 
@@ -513,8 +513,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);
-  border: 1px solid #bbf7d0;
+  background: linear-gradient(135deg, #f0fdf4 0%, #F7F5EF 100%);
+  border: 1px solid #D8E2EC;
   border-radius: 14px;
   padding: 1rem 1.25rem;
 
@@ -533,13 +533,13 @@
     .modal-rating-num {
       font-size: 1.1rem;
       font-weight: 800;
-      color: #065f46;
+      color: #0B1E30;
     }
 
     .modal-sentiment-tag {
       font-size: 0.75rem;
       font-weight: 700;
-      background: #028802;
+      background: #102A43;
       color: #ffffff;
       padding: 3px 10px;
       border-radius: 9999px;
@@ -554,8 +554,8 @@
     gap: 6px;
     font-size: 0.8125rem;
     font-weight: 700;
-    color: #065f46;
-    background: rgba(2, 136, 2, 0.12);
+    color: #0B1E30;
+    background: rgba(16, 42, 67, 0.12);
     padding: 6px 12px;
     border-radius: 9999px;
 
@@ -584,7 +584,7 @@
       top: -4px;
       left: 0;
       font-size: 1.75rem;
-      color: #028802;
+      color: #102A43;
       opacity: 0.6;
     }
 
@@ -654,7 +654,7 @@
         transition: width 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 
         &.green-fill {
-          background: #028802;
+          background: #102A43;
         }
         &.blue-fill {
           background: #3b82f6;
@@ -700,7 +700,7 @@
         display: inline-block;
 
         &.veg {
-          background: #16a34a;
+          background: #102A43;
         }
         &.non-veg {
           background: #dc2626;
@@ -720,7 +720,7 @@
 
     .dish-price {
       font-weight: 700;
-      color: #028802;
+      color: #102A43;
     }
   }
 }
@@ -808,15 +808,15 @@
     transition: all 0.2s ease;
 
     &:hover {
-      background: rgba(2, 136, 2, 0.08);
-      color: #028802;
-      border-color: #028802;
+      background: rgba(16, 42, 67, 0.08);
+      color: #102A43;
+      border-color: #102A43;
     }
 
     &.liked {
-      background: #028802;
+      background: #102A43;
       color: #ffffff;
-      border-color: #028802;
+      border-color: #102A43;
     }
   }
 
@@ -884,7 +884,7 @@
 
   .success-icon {
     font-size: 4rem;
-    color: #028802;
+    color: #102A43;
   }
 
   h4 {
@@ -998,8 +998,8 @@
     font-family: inherit;
 
     &:focus {
-      border-color: #028802;
-      box-shadow: 0 0 0 3px rgba(2, 136, 2, 0.12);
+      border-color: #102A43;
+      box-shadow: 0 0 0 3px rgba(16, 42, 67, 0.12);
     }
   }
 
@@ -1037,7 +1037,7 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    background: #028802;
+    background: #102A43;
     color: #ffffff;
     border: none;
     padding: 0.65rem 1.65rem;
@@ -1045,13 +1045,13 @@
     font-size: 0.875rem;
     font-weight: 700;
     cursor: pointer;
-    box-shadow: 0 4px 14px rgba(2, 136, 2, 0.25);
+    box-shadow: 0 4px 14px rgba(16, 42, 67, 0.25);
     transition: all 0.2s ease;
 
     &:hover {
-      background: #026b02;
+      background: #0B1E30;
       transform: translateY(-1px);
-      box-shadow: 0 6px 18px rgba(2, 136, 2, 0.32);
+      box-shadow: 0 6px 18px rgba(16, 42, 67, 0.32);
     }
 
     svg {
