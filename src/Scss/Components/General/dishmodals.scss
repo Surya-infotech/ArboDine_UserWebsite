@@ -470,7 +470,7 @@
       transition: all 0.2s ease;
 
       &:hover {
-        background: linear-gradient(135deg, #029902 0%, #027a02 100%);
+        background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
         transform: translateY(-1px);
         box-shadow: 0 6px 18px rgba(16, 42, 67, 0.35);
       }
@@ -507,7 +507,7 @@
 
 .addon-weight-tag,
 .tag-badge--weight {
-  background: #f0fdf4 !important;
+  background: #F7F5EF !important;
   color: #102A43 !important;
   border: 1px solid #D8E2EC;
   font-size: 0.72rem;
@@ -565,7 +565,7 @@
     &:hover:not(:disabled) {
       border-color: #102A43;
       color: #102A43;
-      background: #f0fdf4;
+      background: #F7F5EF;
     }
 
     &.is-active {

@@ -365,7 +365,7 @@
   transition: all 0.25s ease;
 
   &:hover:not(:disabled) {
-    background: linear-gradient(135deg, #029b02 0%, #027a02 100%);
+    background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
     transform: translateY(-2px);
     box-shadow: 0 12px 25px -2px rgba(16, 42, 67, 0.45);
   }
@@ -462,7 +462,7 @@
     }
 
     &:hover {
-      background: #f0fdf4;
+      background: #F7F5EF;
       border-color: #102A43;
       color: #102A43;
       transform: translateY(-1px);

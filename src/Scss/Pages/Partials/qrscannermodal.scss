@@ -159,7 +159,7 @@
   position: absolute;
   width: 26px;
   height: 26px;
-  border-color: #22c55e;
+  border-color: #102A43;
   border-style: solid;
 }
 
@@ -196,7 +196,7 @@
   left: 5%;
   right: 5%;
   height: 2px;
-  background: linear-gradient(90deg, transparent, #22c55e 50%, transparent);
+  background: linear-gradient(90deg, transparent, #102A43 50%, transparent);
   box-shadow: 0 0 10px 3px rgba(16, 42, 67, 0.75);
   animation: qrLaserScan 2s ease-in-out infinite alternate;
 }
@@ -270,7 +270,7 @@
     color: #ffffff;
 
     &:hover {
-      background: #027302;
+      background: #0B1E30;
       box-shadow: 0 4px 12px rgba(16, 42, 67, 0.3);
       transform: translateY(-1px);
     }

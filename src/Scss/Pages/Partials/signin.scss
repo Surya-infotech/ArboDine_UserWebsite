@@ -187,7 +187,7 @@
       transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
 
       &.success {
-        background: linear-gradient(135deg, #102A43 0%, #102A43 100%);
+        background: linear-gradient(135deg, #102A43 0%, #1D4268 100%);
         color: #ffffff;
         transform: scale(1.1);
       }
@@ -514,7 +514,7 @@
     &:hover:not(:disabled) {
       transform: translateY(-2px);
       box-shadow: 0 14px 24px -4px rgba(16, 42, 67, 0.45);
-      background: linear-gradient(135deg, #029402 0%, #027502 100%);
+      background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
     }
 
     &:active:not(:disabled) {

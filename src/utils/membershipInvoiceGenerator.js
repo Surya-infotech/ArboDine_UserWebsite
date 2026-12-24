@@ -293,7 +293,7 @@ const buildInvoiceStyles = () => `
     overflow: hidden;
   }
   .mem-table th {
-    background: #f0fdf4;
+    background: #F7F5EF;
     color: #0B1E30;
     font-size: 11px;
     font-weight: 800;

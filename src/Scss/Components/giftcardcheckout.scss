@@ -45,7 +45,7 @@
     transition: all 0.15s ease;
 
     &:hover:not(:disabled) {
-      background: #f0fdf4;
+      background: #F7F5EF;
     }
 
     &.is-applied {
@@ -64,7 +64,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 0.6rem;
-    background: #f0fdf4;
+    background: #F7F5EF;
     border: 1px solid #DFC48C;
     border-radius: 12px;
     padding: 0.5rem 0.65rem;
@@ -82,7 +82,7 @@
 
     .gc-applied-code {
       font-weight: 800;
-      color: #14532d;
+      color: #0B1E30;
     }
 
     .gc-applied-avail {

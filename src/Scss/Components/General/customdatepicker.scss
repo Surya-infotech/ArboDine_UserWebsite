@@ -161,7 +161,7 @@
       &:hover {
         border-color: #102A43;
         color: #102A43;
-        background: #f0fdf4;
+        background: #F7F5EF;
       }
     }
 
@@ -181,7 +181,7 @@
       transition: background 0.15s ease, color 0.15s ease;
 
       &:hover {
-        background: #f0fdf4;
+        background: #F7F5EF;
         color: #102A43;
       }
 
@@ -239,7 +239,7 @@
         }
 
         &:hover:not(:disabled):not(.is-selected) {
-          background: #f0fdf4;
+          background: #F7F5EF;
           color: #102A43;
         }
 
@@ -284,7 +284,7 @@
         &:hover:not(:disabled) {
           border-color: #102A43;
           color: #102A43;
-          background: #f0fdf4;
+          background: #F7F5EF;
         }
 
         &:disabled {
@@ -338,7 +338,7 @@
           color: #102A43;
 
           &:hover:not(:disabled) {
-            background: #f0fdf4;
+            background: #F7F5EF;
           }
 
           &:disabled {

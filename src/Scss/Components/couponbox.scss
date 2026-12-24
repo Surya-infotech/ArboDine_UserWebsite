@@ -4,7 +4,7 @@
   margin-bottom: 0.75rem;
 
   .applied-membership-card {
-    background: #f0fdf4;
+    background: #F7F5EF;
     border: 1px solid #DFC48C;
     border-radius: 14px;
     padding: 0.62rem 0.78rem;
@@ -221,7 +221,7 @@
     justify-content: space-between;
     align-items: center;
     gap: 0.75rem;
-    background: #f0fdf4;
+    background: #F7F5EF;
     border: 1px solid #D8E2EC;
     border-radius: 14px;
     padding: 0.75rem 0.9rem;
@@ -419,7 +419,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 0.65rem;
-    background: #f0fdf4;
+    background: #F7F5EF;
     border: 1px solid #DFC48C;
     border-radius: 14px;
     padding: 0.62rem 0.78rem;
@@ -687,7 +687,7 @@
       }
 
       &.is-applied {
-        background: #f0fdf4;
+        background: #F7F5EF;
         border-color: #102A43;
         box-shadow: 0 4px 16px rgba(16, 42, 67, 0.12);
 
@@ -805,8 +805,8 @@
         gap: 0.35rem;
         padding: 0.22rem 0.55rem;
         border-radius: 7px;
-        border: 1px dashed #22c55e;
-        background: #f0fdf4;
+        border: 1px dashed #102A43;
+        background: #F7F5EF;
         color: #0B1E30;
         font-size: 0.78rem;
         font-weight: 800;
@@ -1032,7 +1032,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 0.65rem;
-    background: #f0fdf4;
+    background: #F7F5EF;
     border: 1px solid #DFC48C;
     border-radius: 14px;
     padding: 0.62rem 0.78rem;
@@ -1197,7 +1197,7 @@
     margin-top: 6px;
     padding: 6px 10px;
     border-radius: 8px;
-    background: #f0fdf4;
+    background: #F7F5EF;
     border: 1px solid #D8E2EC;
     color: #0B1E30;
     font-size: 0.78rem;
@@ -1298,7 +1298,7 @@
       transition: all 0.2s ease;
 
       &:hover {
-        background: linear-gradient(135deg, #029902 0%, #027a02 100%);
+        background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
         transform: translateY(-1px);
         box-shadow: 0 6px 18px rgba(16, 42, 67, 0.32);
       }
@@ -1334,7 +1334,7 @@
 
     .reward-rate-hint {
       align-self: flex-start;
-      background: #f0fdf4;
+      background: #F7F5EF;
       border: 1px solid #D8E2EC;
       color: #0B1E30;
       border-radius: 999px;

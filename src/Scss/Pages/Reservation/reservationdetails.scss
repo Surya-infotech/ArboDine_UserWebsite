@@ -66,7 +66,7 @@
 
         &:hover {
           border-color: #102A43;
-          background: #f0fdf4;
+          background: #F7F5EF;
           transform: translateY(-1px);
         }
       }
@@ -95,7 +95,7 @@
       width: 100%;
 
       &.green {
-        background: linear-gradient(90deg, #102A43 0%, #22c55e 100%);
+        background: linear-gradient(90deg, #102A43 0%, #1D4268 100%);
       }
     }
   }
@@ -301,8 +301,8 @@
         }
 
         &.teal {
-          background: rgba(13, 148, 136, 0.1);
-          color: #0d9488;
+          background: rgba(16, 42, 67, 0.1);
+          color: #102A43;
         }
       }
 
@@ -535,7 +535,7 @@
 
         &:hover {
           border-color: #102A43;
-          background: #f0fdf4;
+          background: #F7F5EF;
         }
 
         &.selected {
@@ -586,7 +586,7 @@
         cursor: pointer;
 
         &:hover:not(:disabled) {
-          background: #026e02;
+          background: #0B1E30;
         }
 
         &:disabled {
@@ -754,7 +754,7 @@
           box-shadow: 0 4px 14px rgba(16, 42, 67, 0.28);
 
           &:hover {
-            background: linear-gradient(135deg, #029902 0%, #027a02 100%);
+            background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
             transform: translateY(-2px);
             box-shadow: 0 6px 18px rgba(16, 42, 67, 0.35);
           }
@@ -772,7 +772,7 @@
           &:hover {
             border-color: #102A43;
             color: #102A43;
-            background: #f0fdf4;
+            background: #F7F5EF;
             transform: translateY(-2px);
           }
 
@@ -821,18 +821,18 @@
     font-size: 12px;
     font-weight: 700;
     color: #ffffff;
-    background-color: #0d9488;
+    background-color: #102A43;
   }
 
   .payment-badge {
     &.is-type-badge {
-      background-color: #02880218;
+      background-color: #102A4318;
       color: #102A43;
-      border-color: #02880240;
+      border-color: #102A4340;
     }
 
     &.is-deposit-paid {
-      background-color: #d1fae5;
+      background-color: #D8E2EC;
       color: #0B1E30;
       border-color: #cbd5e1;
     }

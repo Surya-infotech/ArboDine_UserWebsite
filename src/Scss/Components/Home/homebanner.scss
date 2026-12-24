@@ -196,7 +196,7 @@
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
 
   .highlight-text {
-    background: linear-gradient(135deg, #C6A15B 0%, #22c55e 100%);
+    background: linear-gradient(135deg, #C6A15B 0%, #102A43 100%);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -252,7 +252,7 @@
   &:hover {
     transform: translateY(-3px) scale(1.02);
     box-shadow: 0 12px 30px rgba(16, 42, 67, 0.55);
-    background: linear-gradient(135deg, #039e03 0%, #102A43 100%);
+    background: linear-gradient(135deg, #102A43 0%, #1D4268 100%);
 
     &::after {
       left: 100%;

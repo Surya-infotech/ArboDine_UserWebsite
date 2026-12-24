@@ -35,7 +35,7 @@
   }
 
   &.deal-card {
-    background: linear-gradient(180deg, #ffffff 0%, #fafffa 100%);
+    background: linear-gradient(180deg, #ffffff 0%, #F7F5EF 100%);
   }
 
   &.combo-card {
@@ -142,7 +142,7 @@
   position: absolute;
   top: 12px;
   left: 12px;
-  background: linear-gradient(135deg, #102A43 0%, #00b000 100%);
+  background: linear-gradient(135deg, #102A43 0%, #1D4268 100%);
   color: #ffffff;
   font-size: 0.725rem;
   font-weight: 800;
@@ -371,7 +371,7 @@
   font-size: 0.68rem;
   font-weight: 700;
   color: #102A43;
-  background: #f0fdf4;
+  background: #F7F5EF;
   border: 1px solid #D8E2EC;
   padding: 1px 7px;
   border-radius: 9999px;
@@ -392,7 +392,7 @@
   height: 38px;
   padding: 0;
   border: 1.5px solid #102A43;
-  background: #f0fdf4;
+  background: #F7F5EF;
   color: #102A43;
   border-radius: 50%;
   cursor: pointer;
@@ -510,7 +510,7 @@
     }
 
     &.is-selected {
-      background: #f0fdf4;
+      background: #F7F5EF;
       border-color: #102A43;
       box-shadow: 0 2px 6px rgba(16, 42, 67, 0.1);
     }

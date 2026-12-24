@@ -62,7 +62,7 @@
         transition: all 0.2s ease;
 
         &:hover {
-          background: #f0fdf4;
+          background: #F7F5EF;
           border-color: #102A43;
         }
       }
@@ -156,7 +156,7 @@
         box-shadow: 0 2px 5px rgba(16, 42, 67, 0.25);
 
         &:hover {
-          background: #026c02;
+          background: #0B1E30;
           transform: scale(1.05);
           box-shadow: 0 4px 10px rgba(16, 42, 67, 0.35);
         }
@@ -219,7 +219,7 @@
           }
 
           &.teal {
-            color: #009688;
+            color: #102A43;
           }
 
           &.red {
@@ -253,11 +253,11 @@
 
       &.primary,
       &.green {
-        background: #4caf50;
+        background: #102A43;
       }
 
       &.teal {
-        background: #009688;
+        background: #102A43;
       }
 
       &.gold {
@@ -365,8 +365,8 @@
             }
 
             &.teal {
-              background: rgba(13, 148, 136, 0.12);
-              color: #0d9488;
+              background: rgba(16, 42, 67, 0.12);
+              color: #102A43;
             }
           }
 
@@ -398,8 +398,8 @@
                 border-radius: 9999px;
                 font-size: 0.72rem;
                 font-weight: 700;
-                background: rgba(13, 148, 136, 0.14);
-                color: #0f766e;
+                background: rgba(16, 42, 67, 0.14);
+                color: #0B1E30;
               }
 
               .payment-txn-ref {
@@ -440,9 +440,9 @@
           transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 
           &:hover {
-            border-color: #99f6e4;
+            border-color: #D8E2EC;
             background: #ffffff;
-            box-shadow: 0 4px 12px rgba(13, 148, 136, 0.08);
+            box-shadow: 0 4px 12px rgba(16, 42, 67, 0.08);
             transform: translateY(-1px);
           }
 
@@ -471,26 +471,26 @@
               gap: 0.35rem;
               padding: 0.32rem 0.7rem;
               background: #ffffff;
-              border: 1px solid #99f6e4;
+              border: 1px solid #D8E2EC;
               border-radius: 8px;
               box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
               transition: all 0.15s ease;
 
               .table-chip-icon {
                 font-size: 0.95rem;
-                color: #0d9488;
+                color: #102A43;
               }
 
               .table-chip-number {
                 font-size: 0.86rem;
                 font-weight: 700;
-                color: #0f766e;
+                color: #0B1E30;
                 letter-spacing: 0.01em;
               }
 
               &:hover {
-                border-color: #5eead4;
-                background: #f0fdfa;
+                border-color: #C6A15B;
+                background: #F7F5EF;
               }
             }
           }
@@ -1452,7 +1452,7 @@
       .bill-grand-total {
         margin-top: 0.35rem;
         padding: 0.85rem 1rem;
-        background: linear-gradient(135deg, #f0fdf4 0%, #F7F5EF 100%);
+        background: linear-gradient(135deg, #F7F5EF 0%, #F7F5EF 100%);
         border: 1px solid #D8E2EC;
         border-radius: 12px;
         display: flex;
@@ -2061,7 +2061,7 @@
           box-shadow: 0 4px 14px rgba(16, 42, 67, 0.28);
 
           &:hover {
-            background: linear-gradient(135deg, #029902 0%, #027a02 100%);
+            background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
             transform: translateY(-2px);
             box-shadow: 0 6px 18px rgba(16, 42, 67, 0.35);
           }
@@ -2079,7 +2079,7 @@
           &:hover {
             border-color: #102A43;
             color: #102A43;
-            background: #f0fdf4;
+            background: #F7F5EF;
             transform: translateY(-2px);
           }
 
@@ -2807,7 +2807,7 @@
 
       &.active {
         border-color: #102A43;
-        background: #f0fdf4;
+        background: #F7F5EF;
         color: #102A43;
       }
 

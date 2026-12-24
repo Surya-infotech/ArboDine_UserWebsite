@@ -570,7 +570,7 @@
 
   &:hover,
   &.highlighted {
-    background: #f0fdf4;
+    background: #F7F5EF;
   }
 
   .nav-search-item-thumb {
@@ -624,7 +624,7 @@
     width: 7px;
     height: 7px;
     border-radius: 50%;
-    background: #22c55e;
+    background: #102A43;
     flex-shrink: 0;
   }
 
@@ -1002,7 +1002,7 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #102A43 0%, #22c55e 100%);
+  background: linear-gradient(135deg, #102A43 0%, #1D4268 100%);
   color: #ffffff;
   display: flex;
   align-items: center;
@@ -1120,7 +1120,7 @@
     box-shadow: 0 4px 12px rgba(16, 42, 67, 0.25);
 
     &:hover {
-      background: linear-gradient(135deg, #029902 0%, #027a02 100%);
+      background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
       transform: translateY(-1px);
     }
   }
@@ -1349,11 +1349,11 @@
   }
 
   &.unread {
-    background: #edf7ed;
-    border-bottom-color: #dfefdf;
+    background: #EEF3F8;
+    border-bottom-color: #D8E2EC;
 
     &:hover {
-      background: #e2f0e2;
+      background: #EEF3F8;
     }
 
     .notif-item-title {
@@ -1668,7 +1668,7 @@
 
   &:hover,
   &:active {
-    background: #f0fdf4;
+    background: #F7F5EF;
     border-color: #D8E2EC;
     transform: translateY(-1px);
 
@@ -1691,7 +1691,7 @@
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #102A43 0%, #22c55e 100%);
+    background: linear-gradient(135deg, #102A43 0%, #1D4268 100%);
     color: #ffffff;
     display: flex;
     align-items: center;
@@ -1848,7 +1848,7 @@
     box-shadow: 0 4px 12px rgba(16, 42, 67, 0.25);
 
     &:hover {
-      background: #026c02;
+      background: #0B1E30;
       box-shadow: 0 6px 16px rgba(16, 42, 67, 0.35);
     }
 

@@ -80,7 +80,7 @@ export const computePlanCheckoutBreakdown = (plan, { hasPriorMembership = false 
  */
 export const resolvePlanAccent = (color, fallback = "#102A43") => {
   const normalized = String(color || "").trim().toLowerCase();
-  if (!normalized || normalized === "#0d9488" || normalized === "#0f766e") {
+  if (!normalized || normalized === "#102A43" || normalized === "#0B1E30") {
     return fallback;
   }
   return color;
