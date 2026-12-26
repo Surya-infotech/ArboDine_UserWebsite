@@ -7,7 +7,7 @@
  */
 
 const COOKIE_SESSION_MARKER = "cookie_session";
-const SESSION_SYNC_CHANNEL = "savoryops_customer_session";
+const SESSION_SYNC_CHANNEL = "arbodine_customer_session";
 
 let sessionChannel = null;
 let isApplyingRemoteSync = false;
@@ -44,7 +44,7 @@ export const waitForTabSessionSync = (timeoutMs = 150) => {
 };
 
 export const initSecureTokenStorage = ({
-  customerTokenKey = "savoryopscustomer_token",
+  customerTokenKey = "arbodinecustomer_token",
   customerIdKey = "",
   backendUrl = "",
   isDev = Boolean(import.meta.env?.DEV),
@@ -236,8 +236,8 @@ export const initSecureTokenStorage = ({
   }
 
   try {
-    if (window.__savoryopsCustomerFetchWrapped) return;
-    window.__savoryopsCustomerFetchWrapped = true;
+    if (window.__arbodineCustomerFetchWrapped) return;
+    window.__arbodineCustomerFetchWrapped = true;
 
     const baseFetch = window.fetch.bind(window);
     window.fetch = function (resource, config = {}) {

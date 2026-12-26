@@ -1,6 +1,6 @@
 /**
  * Centralized Cart Service for ArboDine User Website
- * 100% Compatible with SavoryOps_UserApp Cart Architecture
+ * 100% Compatible with ArboDine_UserApp Cart Architecture
  * Handles cart persistence, item comparison, quantity aggregation, and reactive updates.
  */
 
@@ -129,7 +129,7 @@ const mergeDuplicateCartItems = (cart = []) => {
 };
 
 /**
- * Add item to cart matching SavoryOps_UserApp specification:
+ * Add item to cart matching ArboDine_UserApp specification:
  * If an item with identical itemId, addons, and special instructions exists, increments quantity.
  * Otherwise, creates a new cart entry with unique cartItemId.
  */

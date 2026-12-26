@@ -1,6 +1,6 @@
 /* ==========================================================================
    ArboDine User Website - Cart Page Styles (SCSS)
-   Matches ArboDine Design System & SavoryOps_UserApp Cart UX
+   Matches ArboDine Design System & ArboDine_UserApp Cart UX
    ========================================================================== */
 
 @use "../../Components/billsummary";
@@ -29,7 +29,7 @@
 }
 
 
-/* Info Cards Row (Order Type, Table No, Order No) - Matches SavoryOps_UserApp */
+/* Info Cards Row (Order Type, Table No, Order No) - Matches ArboDine_UserApp */
 .cart-info-cards-row {
   display: flex;
   align-items: center;

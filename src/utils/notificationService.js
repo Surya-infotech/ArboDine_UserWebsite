@@ -9,10 +9,10 @@ import { getActiveTranslations } from "./LanguageLoader.jsx";
  */
 
 const LEGACY_NOTIFICATION_STORAGE_KEYS = [
-  "savoryops_customer_notifications",
-  "savoryops_customer_notifications_server",
+  "arbodine_customer_notifications",
+  "arbodine_customer_notifications_server",
 ];
-const NOTIFICATION_BROADCAST_CHANNEL = "savoryops_customer_notifications";
+const NOTIFICATION_BROADCAST_CHANNEL = "arbodine_customer_notifications";
 
 const BACKEND_URL = import.meta.env.VITE_BACKEND_URL;
 const CUSTOMER_TOKEN_KEY = import.meta.env.VITE_CUSTOMERTOKEN_NAME;
@@ -697,7 +697,7 @@ if (typeof window !== "undefined") {
     }
   });
 
-  window.addEventListener("savoryops_customer_notification", () => {
+  window.addEventListener("arbodine_customer_notification", () => {
     syncNotificationsFromServer({ force: true });
   });
 
