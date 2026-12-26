@@ -101,7 +101,7 @@ const loadLogoAsBase64 = async (url) => {
 };
 
 /**
- * CSS stylesheet exactly matching SavoryOps_UserApp/src/utils/invoiceTemplate.js
+ * CSS stylesheet exactly matching ArboDine_UserApp/src/utils/invoiceTemplate.js
  */
 const generateInvoiceStyles = () => `
   @page {
@@ -595,7 +595,7 @@ const generateInvoiceStyles = () => `
 `;
 
 /**
- * Builds the inner invoice HTML matching SavoryOps_UserApp/src/utils/invoiceTemplate.js
+ * Builds the inner invoice HTML matching ArboDine_UserApp/src/utils/invoiceTemplate.js
  */
 const generateInvoiceBodyHTML = (
   orderData,
