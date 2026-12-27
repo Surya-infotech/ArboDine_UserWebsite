@@ -223,7 +223,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="savory-footer">
+    <footer className="arbodine-footer">
       <div className="footer-inner">
         <div className="footer-grid">
           {/* Brand Info */}
