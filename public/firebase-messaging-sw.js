@@ -4,12 +4,12 @@ importScripts("https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js
 importScripts("https://www.gstatic.com/firebasejs/10.12.0/firebase-messaging-compat.js");
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDwK5CJM5X5MwRWSpTTFjBoq5O6YuYGUYo",
-  authDomain: "savoryops-notification.firebaseapp.com",
-  projectId: "savoryops-notification",
-  storageBucket: "savoryops-notification.firebasestorage.app",
-  messagingSenderId: "166494710636",
-  appId: "1:166494710636:web:dceb6ddbdbb326daf1e149",
+  apiKey: "AIzaSyABJIzDXVAvSsvUiUxBkzy2-8_sYbF305Y",
+  authDomain: "arbordy-business-solutions.firebaseapp.com",
+  projectId: "arbordy-business-solutions",
+  storageBucket: "arbordy-business-solutions.firebasestorage.app",
+  messagingSenderId: "304936126950",
+  appId: "1:304936126950:web:56b0ab840f3c239eb56e27",
 };
 
 firebase.initializeApp(firebaseConfig);
