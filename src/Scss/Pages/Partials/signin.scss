@@ -379,41 +379,6 @@
     }
   }
 
-  /* Demo Fill Strip */
-  .demo-fill-strip {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 0.8rem;
-    color: #64748b;
-
-    .demo-chip-btn {
-      background: #f1f5f9;
-      border: 1px dashed #cbd5e1;
-      border-radius: 9999px;
-      padding: 3px 10px;
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: #102A43;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-
-      &:hover:not(:disabled) {
-        background: rgba(16, 42, 67, 0.08);
-        border-color: #102A43;
-        transform: translateY(-1px);
-      }
-
-      &:disabled {
-        opacity: 0.7;
-        cursor: not-allowed;
-      }
-    }
-  }
-
 
   /* 6-Digit OTP Boxes */
   .otp-boxes-grid {
@@ -620,12 +585,5 @@
   50% {
     opacity: 0.35;
     transform: scale(0.85);
-  }
-}
-
-.signin-page-wrapper {
-  .demo-fill-strip.is-centered-otp {
-    justify-content: center;
-    margin-bottom: 8px;
   }
 }
