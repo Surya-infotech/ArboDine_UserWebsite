@@ -435,7 +435,7 @@ const SigninPage = () => {
                       id="customer-phone-input"
                       international
                       countrySelectComponent={CustomCountrySelect}
-                      defaultCountry="US"
+                      defaultCountry="IN"
                       value={phoneNumber}
                       onChange={setPhoneNumber}
                       placeholder={translations.entermobilenumber}

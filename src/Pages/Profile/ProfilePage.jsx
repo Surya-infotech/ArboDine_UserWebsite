@@ -737,7 +737,7 @@ const ProfilePage = () => {
                       }}
                       international
                       countrySelectComponent={CustomCountrySelect}
-                      defaultCountry="US"
+                      defaultCountry="IN"
                       value={mobileNumber}
                       onChange={(val) => {
                         setMobileNumber(val || "");
