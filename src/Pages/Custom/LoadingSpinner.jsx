@@ -33,7 +33,7 @@ const LoadingSpinner = ({ type = "page", size = 36, showBreadcrumb = true }) => 
       <div className="loading-spinner-fallback">
         <CircularProgress
           size={size}
-          sx={{ color: "var(--primary-color, #102A43)" }}
+          sx={{ color: "var(--primary-color, #9B4948)" }}
         />
       </div>
     );

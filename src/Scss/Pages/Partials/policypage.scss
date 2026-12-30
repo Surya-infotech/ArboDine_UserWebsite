@@ -45,8 +45,8 @@
       width: 54px;
       height: 54px;
       border-radius: 16px;
-      background: linear-gradient(135deg, rgba(16, 42, 67, 0.12) 0%, rgba(198, 161, 91, 0.25) 100%);
-      color: #102A43;
+      background: linear-gradient(135deg, rgba(155, 73, 72, 0.12) 0%, rgba(198, 161, 91, 0.25) 100%);
+      color: #9B4948;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -73,8 +73,8 @@
         display: inline-flex;
         align-items: center;
         background: #F7F5EF;
-        color: #0B1E30;
-        border: 1px solid #D8E2EC;
+        color: #743332;
+        border: 1px solid #EAD5D5;
         font-size: 0.76rem;
         font-weight: 700;
         text-transform: uppercase;
@@ -171,9 +171,9 @@
       }
 
       &.active {
-        background: #102A43;
+        background: #9B4948;
         color: #ffffff;
-        box-shadow: 0 4px 10px rgba(16, 42, 67, 0.2);
+        box-shadow: 0 4px 10px rgba(155, 73, 72, 0.2);
       }
     }
   }
@@ -263,21 +263,21 @@
       }
 
       a {
-        color: #102A43;
+        color: #9B4948;
         text-decoration: underline;
         font-weight: 500;
         &:hover {
-          color: #0B1E30;
+          color: #743332;
         }
       }
 
       blockquote {
         margin: 1.5rem 0;
         padding: 12px 20px;
-        border-left: 4px solid #102A43;
+        border-left: 4px solid #9B4948;
         background: #F7F5EF;
         border-radius: 0 12px 12px 0;
-        color: #0B1E30;
+        color: #743332;
         font-style: italic;
       }
 
@@ -361,7 +361,7 @@
       .policy-footer-contact {
         .contact-link {
           font-size: 0.86rem;
-          color: #102A43;
+          color: #9B4948;
           font-weight: 600;
           text-decoration: none;
 
@@ -399,15 +399,15 @@
       display: inline-flex;
       padding: 10px 24px;
       border-radius: 12px;
-      background: #102A43;
+      background: #9B4948;
       color: #ffffff;
       font-weight: 600;
       text-decoration: none;
       transition: all 0.2s ease;
 
       &:hover {
-        background: #0B1E30;
-        box-shadow: 0 4px 12px rgba(16, 42, 67, 0.25);
+        background: #743332;
+        box-shadow: 0 4px 12px rgba(155, 73, 72, 0.25);
       }
     }
   }

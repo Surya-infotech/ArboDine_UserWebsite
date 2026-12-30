@@ -305,7 +305,7 @@ const ReservationDetails = ({
               showSnackbar(translations.depositpaymentpendinghint, "warning");
             },
           },
-          theme: { color: "#102A43" },
+          theme: { color: "#9B4948" },
         });
         rzp.on("payment.failed", (failRes) => {
           setIsSubmittingDepositPayment(false);

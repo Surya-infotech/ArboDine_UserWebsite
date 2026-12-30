@@ -69,8 +69,8 @@
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: rgba(16, 42, 67, 0.1);
-  color: #102A43;
+  background: rgba(155, 73, 72, 0.1);
+  color: #9B4948;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -159,7 +159,7 @@
   position: absolute;
   width: 26px;
   height: 26px;
-  border-color: #102A43;
+  border-color: #9B4948;
   border-style: solid;
 }
 
@@ -196,8 +196,8 @@
   left: 5%;
   right: 5%;
   height: 2px;
-  background: linear-gradient(90deg, transparent, #102A43 50%, transparent);
-  box-shadow: 0 0 10px 3px rgba(16, 42, 67, 0.75);
+  background: linear-gradient(90deg, transparent, #9B4948 50%, transparent);
+  box-shadow: 0 0 10px 3px rgba(155, 73, 72, 0.75);
   animation: qrLaserScan 2s ease-in-out infinite alternate;
 }
 
@@ -266,12 +266,12 @@
   transition: all 0.2s ease;
 
   &.primary {
-    background: #102A43;
+    background: #9B4948;
     color: #ffffff;
 
     &:hover {
-      background: #0B1E30;
-      box-shadow: 0 4px 12px rgba(16, 42, 67, 0.3);
+      background: #743332;
+      box-shadow: 0 4px 12px rgba(155, 73, 72, 0.3);
       transform: translateY(-1px);
     }
   }

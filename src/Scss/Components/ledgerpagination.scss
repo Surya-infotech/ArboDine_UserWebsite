@@ -82,8 +82,8 @@
       transition: all 0.15s ease;
 
       &:hover:not(:disabled) {
-        border-color: #102A43;
-        color: #102A43;
+        border-color: #9B4948;
+        color: #9B4948;
         background: #F7F5EF;
       }
 
@@ -93,8 +93,8 @@
       }
 
       &.active {
-        background: #102A43;
-        border-color: #102A43;
+        background: #9B4948;
+        border-color: #9B4948;
         color: #ffffff;
       }
     }

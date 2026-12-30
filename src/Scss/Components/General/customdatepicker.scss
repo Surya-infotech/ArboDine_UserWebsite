@@ -28,11 +28,11 @@
 
     &:focus-visible {
       outline: none;
-      border-color: #102A43;
-      box-shadow: 0 0 0 3px rgba(16, 42, 67, 0.15);
+      border-color: #9B4948;
+      box-shadow: 0 0 0 3px rgba(155, 73, 72, 0.15);
 
       .date-trigger-icon {
-        color: #102A43;
+        color: #9B4948;
       }
     }
 
@@ -102,11 +102,11 @@
   }
 
   &.is-open .custom-date-trigger {
-    border-color: #102A43;
-    box-shadow: 0 0 0 3px rgba(16, 42, 67, 0.15);
+    border-color: #9B4948;
+    box-shadow: 0 0 0 3px rgba(155, 73, 72, 0.15);
 
     .date-trigger-icon {
-      color: #102A43;
+      color: #9B4948;
     }
   }
 
@@ -159,8 +159,8 @@
       transition: all 0.15s ease;
 
       &:hover {
-        border-color: #102A43;
-        color: #102A43;
+        border-color: #9B4948;
+        color: #9B4948;
         background: #F7F5EF;
       }
     }
@@ -182,7 +182,7 @@
 
       &:hover {
         background: #F7F5EF;
-        color: #102A43;
+        color: #9B4948;
       }
 
       .cdp-period-arrow {
@@ -192,7 +192,7 @@
 
         &.open {
           transform: rotate(180deg);
-          color: #102A43;
+          color: #9B4948;
         }
       }
     }
@@ -240,20 +240,20 @@
 
         &:hover:not(:disabled):not(.is-selected) {
           background: #F7F5EF;
-          color: #102A43;
+          color: #9B4948;
         }
 
         &.is-today:not(.is-selected) {
-          border-color: #102A43;
-          color: #102A43;
+          border-color: #9B4948;
+          color: #9B4948;
           font-weight: 700;
         }
 
         &.is-selected {
-          background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
+          background: linear-gradient(135deg, #9B4948 0%, #743332 100%);
           color: #ffffff;
           font-weight: 700;
-          box-shadow: 0 3px 8px rgba(16, 42, 67, 0.25);
+          box-shadow: 0 3px 8px rgba(155, 73, 72, 0.25);
         }
 
         &:disabled {
@@ -282,8 +282,8 @@
         transition: all 0.15s ease;
 
         &:hover:not(:disabled) {
-          border-color: #102A43;
-          color: #102A43;
+          border-color: #9B4948;
+          color: #9B4948;
           background: #F7F5EF;
         }
 
@@ -294,9 +294,9 @@
         }
 
         &.is-selected {
-          background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
+          background: linear-gradient(135deg, #9B4948 0%, #743332 100%);
           color: #ffffff;
-          border-color: #102A43;
+          border-color: #9B4948;
         }
       }
     }
@@ -335,7 +335,7 @@
         }
 
         &.is-primary {
-          color: #102A43;
+          color: #9B4948;
 
           &:hover:not(:disabled) {
             background: #F7F5EF;

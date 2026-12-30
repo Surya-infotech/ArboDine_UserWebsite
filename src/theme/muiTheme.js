@@ -10,7 +10,7 @@ export const muiTheme = createTheme({
     borderRadius: 12,
   },
   palette: {
-    primary: { main: "#102A43" },
+    primary: { main: "#9B4948" },
     secondary: { main: "#C6A15B" },
     background: {
       default: "#ffffff",

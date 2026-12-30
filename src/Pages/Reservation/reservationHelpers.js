@@ -62,10 +62,10 @@ export const getReservationStatusConfig = (status, translations = {}) => {
     case "confirmed":
       return {
         label: translations.confirmed,
-        color: "#1D4268",
+        color: "#B55F5E",
         bgColor: "#d1fae5",
         borderColor: "#DFC48C",
-        dotColor: "#102A43",
+        dotColor: "#9B4948",
         iconType: "check",
       };
     case "seated":

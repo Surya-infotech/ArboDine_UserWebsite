@@ -27,7 +27,7 @@
     &.glow-1 {
       top: -100px;
       left: -100px;
-      background: rgba(16, 42, 67, 0.12);
+      background: rgba(155, 73, 72, 0.12);
     }
 
     &.glow-2 {
@@ -96,7 +96,7 @@
           }
 
           .brand-meta .brand-name {
-            color: #102A43;
+            color: #9B4948;
           }
         }
       }
@@ -134,13 +134,13 @@
           width: 100%;
           height: 100%;
           border-radius: 18px;
-          background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
+          background: linear-gradient(135deg, #9B4948 0%, #743332 100%);
           display: flex;
           align-items: center;
           justify-content: center;
           color: #ffffff;
           border: none;
-          box-shadow: 0 4px 14px rgba(16, 42, 67, 0.15);
+          box-shadow: 0 4px 14px rgba(155, 73, 72, 0.15);
 
           .fallback-icon {
             font-size: 2rem;
@@ -178,16 +178,16 @@
       height: 58px;
       margin: 0 auto 16px;
       border-radius: 18px;
-      background: linear-gradient(135deg, rgba(16, 42, 67, 0.12) 0%, rgba(198, 161, 91, 0.25) 100%);
-      color: #102A43;
+      background: linear-gradient(135deg, rgba(155, 73, 72, 0.12) 0%, rgba(198, 161, 91, 0.25) 100%);
+      color: #9B4948;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 8px 20px -4px rgba(16, 42, 67, 0.18);
+      box-shadow: 0 8px 20px -4px rgba(155, 73, 72, 0.18);
       transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
 
       &.success {
-        background: linear-gradient(135deg, #102A43 0%, #1D4268 100%);
+        background: linear-gradient(135deg, #9B4948 0%, #B55F5E 100%);
         color: #ffffff;
         transform: scale(1.1);
       }
@@ -219,7 +219,7 @@
         margin-left: 8px;
         background: transparent;
         border: none;
-        color: #102A43;
+        color: #9B4948;
         font-size: 0.82rem;
         font-weight: 600;
         cursor: pointer;
@@ -228,7 +228,7 @@
         transition: background 0.2s ease;
 
         &:hover {
-          background: rgba(16, 42, 67, 0.08);
+          background: rgba(155, 73, 72, 0.08);
           text-decoration: underline;
         }
 
@@ -281,7 +281,7 @@
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
 
     &:focus-within {
-      box-shadow: 0 0 0 4px rgba(16, 42, 67, 0.12);
+      box-shadow: 0 0 0 4px rgba(155, 73, 72, 0.12);
     }
 
     &.has-error {
@@ -401,15 +401,15 @@
       transition: all 0.2s ease;
 
       &:focus {
-        border-color: #102A43;
-        box-shadow: 0 0 0 4px rgba(16, 42, 67, 0.15);
+        border-color: #9B4948;
+        box-shadow: 0 0 0 4px rgba(155, 73, 72, 0.15);
         background: #ffffff;
         transform: translateY(-2px);
       }
 
       &.filled {
-        border-color: #102A43;
-        background: rgba(16, 42, 67, 0.02);
+        border-color: #9B4948;
+        background: rgba(155, 73, 72, 0.02);
       }
 
       &.error {
@@ -438,7 +438,7 @@
       gap: 5px;
       background: transparent;
       border: none;
-      color: #102A43;
+      color: #9B4948;
       font-weight: 600;
       font-size: 0.88rem;
       cursor: pointer;
@@ -447,7 +447,7 @@
       transition: all 0.2s ease;
 
       &:hover {
-        background: rgba(16, 42, 67, 0.08);
+        background: rgba(155, 73, 72, 0.08);
         text-decoration: underline;
       }
 
@@ -466,20 +466,20 @@
     align-items: center;
     justify-content: center;
     gap: 10px;
-    background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
+    background: linear-gradient(135deg, #9B4948 0%, #743332 100%);
     color: #ffffff;
     border: none;
     border-radius: 14px;
     font-size: 1rem;
     font-weight: 600;
     cursor: pointer;
-    box-shadow: 0 10px 20px -5px rgba(16, 42, 67, 0.35);
+    box-shadow: 0 10px 20px -5px rgba(155, 73, 72, 0.35);
     transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 
     &:hover:not(:disabled) {
       transform: translateY(-2px);
-      box-shadow: 0 14px 24px -4px rgba(16, 42, 67, 0.45);
-      background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
+      box-shadow: 0 14px 24px -4px rgba(155, 73, 72, 0.45);
+      background: linear-gradient(135deg, #9B4948 0%, #743332 100%);
     }
 
     &:active:not(:disabled) {
@@ -509,7 +509,7 @@
       gap: 4px;
 
       svg {
-        color: #102A43;
+        color: #9B4948;
         font-size: 0.95rem;
       }
     }
@@ -543,7 +543,7 @@
       margin-top: 8px;
 
       .MuiCircularProgress-root {
-        color: #102A43;
+        color: #9B4948;
       }
     }
   }
@@ -567,7 +567,7 @@
         font-weight: 500;
 
         &:hover {
-          color: #102A43;
+          color: #9B4948;
         }
       }
     }

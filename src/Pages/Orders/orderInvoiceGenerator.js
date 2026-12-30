@@ -127,7 +127,7 @@ const generateInvoiceStyles = () => `
   }
   .invoice-wrapper .header {
     text-align: center;
-    border-bottom: 2px solid #102A43;
+    border-bottom: 2px solid #9B4948;
     padding-bottom: 10px;
     margin-bottom: 15px;
     background-color: #ffffff;
@@ -162,7 +162,7 @@ const generateInvoiceStyles = () => `
     margin: 0 95px;
   }
   .invoice-wrapper .header h1 {
-    color: #102A43;
+    color: #9B4948;
     margin: 0 0 5px 0;
     font-size: 20px;
     font-weight: bold;
@@ -222,7 +222,7 @@ const generateInvoiceStyles = () => `
     box-sizing: border-box;
   }
   .invoice-wrapper .info-card h3 {
-    color: #102A43;
+    color: #9B4948;
     border-bottom: 1px solid #eeeeee;
     padding-bottom: 5px;
     margin: 0 0 10px 0;
@@ -266,7 +266,7 @@ const generateInvoiceStyles = () => `
     word-break: break-word;
   }
   .invoice-wrapper .status-badge {
-    background-color: #102A43;
+    background-color: #9B4948;
     color: #ffffff;
     padding: 2px 6px;
     border-radius: 8px;
@@ -280,7 +280,7 @@ const generateInvoiceStyles = () => `
     color: #333333;
   }
   .invoice-wrapper .status-completed {
-    background-color: #102A43;
+    background-color: #9B4948;
     color: #ffffff;
   }
   .invoice-wrapper .status-unpaid {
@@ -288,7 +288,7 @@ const generateInvoiceStyles = () => `
     color: #ffffff;
   }
   .invoice-wrapper .status-paid {
-    background-color: #102A43;
+    background-color: #9B4948;
     color: #ffffff;
   }
   .invoice-wrapper .status-refunded {
@@ -300,7 +300,7 @@ const generateInvoiceStyles = () => `
     color: #ffffff;
   }
   .invoice-wrapper .items-section-title {
-    color: #102A43;
+    color: #9B4948;
     margin: 0 0 10px 0;
     font-size: 14px;
     font-weight: bold;
@@ -328,7 +328,7 @@ const generateInvoiceStyles = () => `
     text-align: right !important;
   }
   .invoice-wrapper .items-table th {
-    background-color: #102A43;
+    background-color: #9B4948;
     color: #ffffff;
     font-weight: bold;
     font-size: 11px;
@@ -361,7 +361,7 @@ const generateInvoiceStyles = () => `
     box-sizing: border-box;
   }
   .invoice-wrapper .summary h3 {
-    color: #102A43;
+    color: #9B4948;
     border-bottom: 1px solid #eeeeee;
     padding-bottom: 5px;
     margin: 0 0 10px 0;
@@ -379,10 +379,10 @@ const generateInvoiceStyles = () => `
   .invoice-wrapper .total-row {
     font-weight: bold;
     font-size: 14px;
-    border-top: 2px solid #102A43;
+    border-top: 2px solid #9B4948;
     padding-top: 8px;
     margin-top: 8px;
-    color: #102A43;
+    color: #9B4948;
   }
   .invoice-wrapper .cancelled-section-title {
     color: #dc2626;
@@ -489,7 +489,7 @@ const generateInvoiceStyles = () => `
     font-weight: bold;
     font-size: 13px;
     color: #1e293b;
-    border-top: 2px solid #102A43;
+    border-top: 2px solid #9B4948;
     padding-top: 6px;
     margin-top: 6px;
   }
@@ -747,9 +747,9 @@ const generateInvoiceBodyHTML = (
       if (bundleItems.length > 0) {
         const includedItemsLabel = getTranslation("includeditems");
         bundleItemsHtml = `
-          <div style="margin-top: 6px; padding: 6px 8px; background-color: #F7F5EF; border: 1px solid #EEF3F8; border-radius: 6px;">
-            <div style="font-size: 9px; font-weight: bold; color: #0B1E30; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 4px;">
-              <span style="display: inline-block; width: 5px; height: 5px; border-radius: 50%; background-color: #102A43; margin-right: 4px;"></span>
+          <div style="margin-top: 6px; padding: 6px 8px; background-color: #F7F5EF; border: 1px solid #F8EEEE; border-radius: 6px;">
+            <div style="font-size: 9px; font-weight: bold; color: #743332; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 4px;">
+              <span style="display: inline-block; width: 5px; height: 5px; border-radius: 50%; background-color: #9B4948; margin-right: 4px;"></span>
               ${escapeHtml(includedItemsLabel)} (${bundleItems.length})
             </div>
             <div style="display: flex; flex-direction: column; gap: 3px;">
@@ -759,8 +759,8 @@ const generateInvoiceBodyHTML = (
               const biQty = bi?.qty || bi?.quantity || 1;
               const biName = bi?.itemname || bi?.name || bi?.productname || "";
               const qtyBadge = isBiUnlim
-                ? `<span style="background-color: #EEF3F8; color: #102A43; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 11px; line-height: 1;">&infin;</span>`
-                : `<span style="background-color: #EEF3F8; color: #102A43; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 9px;">${escapeHtml(String(biQty))}x</span>`;
+                ? `<span style="background-color: #F8EEEE; color: #9B4948; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 11px; line-height: 1;">&infin;</span>`
+                : `<span style="background-color: #F8EEEE; color: #9B4948; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 9px;">${escapeHtml(String(biQty))}x</span>`;
 
               return `
                     <div style="display: flex; align-items: center; gap: 5px; font-size: 10px; color: #374151; background: #ffffff; border: 1px solid #E5E7EB; border-radius: 4px; padding: 2px 6px;">
@@ -887,9 +887,9 @@ const generateInvoiceBodyHTML = (
       if (bundleItems.length > 0) {
         const includedItemsLabel = getTranslation("includeditems");
         bundleItemsHtml = `
-          <div style="margin-top: 6px; padding: 6px 8px; background-color: #F7F5EF; border: 1px solid #EEF3F8; border-radius: 6px;">
-            <div style="font-size: 9px; font-weight: bold; color: #0B1E30; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 4px;">
-              <span style="display: inline-block; width: 5px; height: 5px; border-radius: 50%; background-color: #102A43; margin-right: 4px;"></span>
+          <div style="margin-top: 6px; padding: 6px 8px; background-color: #F7F5EF; border: 1px solid #F8EEEE; border-radius: 6px;">
+            <div style="font-size: 9px; font-weight: bold; color: #743332; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 4px;">
+              <span style="display: inline-block; width: 5px; height: 5px; border-radius: 50%; background-color: #9B4948; margin-right: 4px;"></span>
               ${escapeHtml(includedItemsLabel)} (${bundleItems.length})
             </div>
             <div style="display: flex; flex-direction: column; gap: 3px;">
@@ -899,8 +899,8 @@ const generateInvoiceBodyHTML = (
               const biQty = bi?.qty || bi?.quantity || 1;
               const biName = bi?.itemname || bi?.name || bi?.productname || "";
               const qtyBadge = isBiUnlim
-                ? `<span style="background-color: #EEF3F8; color: #102A43; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 11px; line-height: 1;">&infin;</span>`
-                : `<span style="background-color: #EEF3F8; color: #102A43; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 9px;">${escapeHtml(String(biQty))}x</span>`;
+                ? `<span style="background-color: #F8EEEE; color: #9B4948; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 11px; line-height: 1;">&infin;</span>`
+                : `<span style="background-color: #F8EEEE; color: #9B4948; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 9px;">${escapeHtml(String(biQty))}x</span>`;
 
               return `
                     <div style="display: flex; align-items: center; gap: 5px; font-size: 10px; color: #374151; background: #ffffff; border: 1px solid #E5E7EB; border-radius: 4px; padding: 2px 6px;">
@@ -1003,7 +1003,7 @@ const generateInvoiceBodyHTML = (
   const showMembershipRow = memberDiscountVal > 0;
   const membershipRow = showMembershipRow
     ? `
-      <div class="summary-row" style="color: #102A43; font-weight: 600;">
+      <div class="summary-row" style="color: #9B4948; font-weight: 600;">
         <span>${escapeHtml(getTranslation("membership"))}${memberCodeLabel}</span>
         <span>- ${formatPrice(memberDiscountVal)}</span>
       </div>
@@ -1032,7 +1032,7 @@ const generateInvoiceBodyHTML = (
     : "";
   const discountRow = discountAmount > 0
     ? `
-      <div class="summary-row" style="color: #1D4268; font-weight: 600;">
+      <div class="summary-row" style="color: #B55F5E; font-weight: 600;">
         <span>${escapeHtml(getTranslation("discount"))}${discountCodeLabel}</span>
         <span>- ${formatPrice(discountAmount)}</span>
       </div>
@@ -1304,7 +1304,7 @@ const generateInvoiceBodyHTML = (
             </div>
             ${tableDetailsHTML
       ? `<div style="margin-top: 8px; padding-top: 8px; border-top: 1px solid #eeeeee;">
-                      <div class="info-item" style="margin-bottom: 6px;"><span class="info-label" style="font-weight: bold; color: #102A43;">${escapeHtml(getTranslation("tabledetails"))}</span></div>
+                      <div class="info-item" style="margin-bottom: 6px;"><span class="info-label" style="font-weight: bold; color: #9B4948;">${escapeHtml(getTranslation("tabledetails"))}</span></div>
                       ${tableDetailsHTML}
                     </div>`
       : ""
@@ -1400,7 +1400,7 @@ const generateInvoiceBodyHTML = (
     }
         ${cashbackEarnedVal > 0
       ? `
-            <div class="summary-row" style="color: #0B1E30; font-weight: 700;">
+            <div class="summary-row" style="color: #743332; font-weight: 700;">
               <span>${escapeHtml(getTranslation("cashbackearned"))}</span>
               <span>+${formatPrice(cashbackEarnedVal)} (${escapeHtml(getTranslation("addedtowallet"))})</span>
             </div>

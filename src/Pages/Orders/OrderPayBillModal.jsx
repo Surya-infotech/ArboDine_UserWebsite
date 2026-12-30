@@ -396,7 +396,7 @@ const OrderPayBillModal = ({
               showSnackbar?.(translations.paymentcancelled, "warning");
             },
           },
-          theme: { color: "#102A43" },
+          theme: { color: "#9B4948" },
         });
         rzp.on("payment.failed", (failRes) => {
           setSubmitting(false);

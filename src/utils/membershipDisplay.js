@@ -78,9 +78,9 @@ export const computePlanCheckoutBreakdown = (plan, { hasPriorMembership = false 
 /**
  * Resolves membership accent colors, keeping default teal aligned with the green website theme.
  */
-export const resolvePlanAccent = (color, fallback = "#102A43") => {
+export const resolvePlanAccent = (color, fallback = "#9B4948") => {
   const normalized = String(color || "").trim().toLowerCase();
-  if (!normalized || normalized === "#102A43" || normalized === "#0B1E30") {
+  if (!normalized || normalized === "#9B4948" || normalized === "#743332") {
     return fallback;
   }
   return color;

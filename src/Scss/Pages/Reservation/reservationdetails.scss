@@ -58,14 +58,14 @@
         background: #ffffff;
         border: 1.5px solid #e2e8f0;
         border-radius: 9999px;
-        color: #102A43;
+        color: #9B4948;
         font-size: 0.88rem;
         font-weight: 700;
         cursor: pointer;
         transition: all 0.2s ease;
 
         &:hover {
-          border-color: #102A43;
+          border-color: #9B4948;
           background: #F7F5EF;
           transform: translateY(-1px);
         }
@@ -95,7 +95,7 @@
       width: 100%;
 
       &.green {
-        background: linear-gradient(90deg, #102A43 0%, #1D4268 100%);
+        background: linear-gradient(90deg, #9B4948 0%, #B55F5E 100%);
       }
     }
   }
@@ -163,8 +163,8 @@
             flex-shrink: 0;
 
             &.primary {
-              background: rgba(16, 42, 67, 0.1);
-              color: #102A43;
+              background: rgba(155, 73, 72, 0.1);
+              color: #9B4948;
             }
 
             &.secondary {
@@ -201,7 +201,7 @@
         gap: 0.6rem;
 
         .section-header-icon {
-          color: #102A43;
+          color: #9B4948;
           font-size: 1.35rem;
         }
 
@@ -296,13 +296,13 @@
         }
 
         &.green {
-          background: rgba(16, 42, 67, 0.1);
-          color: #102A43;
+          background: rgba(155, 73, 72, 0.1);
+          color: #9B4948;
         }
 
         &.teal {
-          background: rgba(16, 42, 67, 0.1);
-          color: #102A43;
+          background: rgba(155, 73, 72, 0.1);
+          color: #9B4948;
         }
       }
 
@@ -319,7 +319,7 @@
         }
 
         .table-highlight {
-          color: #102A43;
+          color: #9B4948;
           font-size: 1.05rem;
           font-weight: 800;
         }
@@ -334,7 +334,7 @@
         }
 
         .guest-highlight {
-          color: #102A43;
+          color: #9B4948;
           font-size: 1.05rem;
           font-weight: 800;
         }
@@ -534,17 +534,17 @@
         transition: all 0.15s ease;
 
         &:hover {
-          border-color: #102A43;
+          border-color: #9B4948;
           background: #F7F5EF;
         }
 
         &.selected {
-          border-color: #102A43;
+          border-color: #9B4948;
           background: #F7F5EF;
-          color: #0B1E30;
+          color: #743332;
 
           .gateway-check-icon {
-            color: #102A43;
+            color: #9B4948;
           }
         }
       }
@@ -576,7 +576,7 @@
         padding: 0.68rem 1.35rem;
         border-radius: 9999px;
         border: none;
-        background: #102A43;
+        background: #9B4948;
         color: #ffffff;
         font-size: 0.9rem;
         font-weight: 700;
@@ -586,7 +586,7 @@
         cursor: pointer;
 
         &:hover:not(:disabled) {
-          background: #0B1E30;
+          background: #743332;
         }
 
         &:disabled {
@@ -749,14 +749,14 @@
         transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 
         &.primary {
-          background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
+          background: linear-gradient(135deg, #9B4948 0%, #743332 100%);
           color: #ffffff;
-          box-shadow: 0 4px 14px rgba(16, 42, 67, 0.28);
+          box-shadow: 0 4px 14px rgba(155, 73, 72, 0.28);
 
           &:hover {
-            background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%);
+            background: linear-gradient(135deg, #9B4948 0%, #743332 100%);
             transform: translateY(-2px);
-            box-shadow: 0 6px 18px rgba(16, 42, 67, 0.35);
+            box-shadow: 0 6px 18px rgba(155, 73, 72, 0.35);
           }
 
           &:active {
@@ -770,8 +770,8 @@
           color: #334155;
 
           &:hover {
-            border-color: #102A43;
-            color: #102A43;
+            border-color: #9B4948;
+            color: #9B4948;
             background: #F7F5EF;
             transform: translateY(-2px);
           }
@@ -821,19 +821,19 @@
     font-size: 12px;
     font-weight: 700;
     color: #ffffff;
-    background-color: #102A43;
+    background-color: #9B4948;
   }
 
   .payment-badge {
     &.is-type-badge {
       background-color: #102A4318;
-      color: #102A43;
+      color: #9B4948;
       border-color: #102A4340;
     }
 
     &.is-deposit-paid {
-      background-color: #D8E2EC;
-      color: #0B1E30;
+      background-color: #EAD5D5;
+      color: #743332;
       border-color: #cbd5e1;
     }
 
@@ -863,8 +863,8 @@
   }
 
   .info-icon-wrap.emerald {
-    background-color: rgba(16, 42, 67, 0.12);
-    color: #102A43;
+    background-color: rgba(155, 73, 72, 0.12);
+    color: #9B4948;
   }
 
   .branch-phone-link {
@@ -896,8 +896,8 @@
   }
 
   .cancel-reservation-btn.is-complete-deposit {
-    background-color: #102A43;
-    border-color: #102A43;
+    background-color: #9B4948;
+    border-color: #9B4948;
     color: #ffffff;
 
     .cancel-btn-icon {
