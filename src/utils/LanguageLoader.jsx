@@ -9,6 +9,7 @@ const loadLanguage = async (lang) => {
         let loaded = defaultTranslations;
         switch (lang) {
             case 'English': loaded = defaultTranslations; break;
+            case 'Afrikaans': loaded = (await import('../Translations/Afrikaans.json')).default; break;
             case 'Arabic': loaded = (await import('../Translations/Arabic.json')).default; break;
             case 'Chinese (S)': loaded = (await import('../Translations/Chinese (S).json')).default; break;
             case 'Chinese (T)': loaded = (await import('../Translations/Chinese (T).json')).default; break;
@@ -26,6 +27,7 @@ const loadLanguage = async (lang) => {
             case 'Russian': loaded = (await import('../Translations/Russian.json')).default; break;
             case 'Spanish': loaded = (await import('../Translations/Spanish.json')).default; break;
             case 'Turkish': loaded = (await import('../Translations/Turkish.json')).default; break;
+            case 'Zulu': loaded = (await import('../Translations/Zulu.json')).default; break;
             default: loaded = defaultTranslations;
         }
         activeTranslations = loaded || defaultTranslations;
